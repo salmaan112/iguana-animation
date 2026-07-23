@@ -1,7 +1,4 @@
-
-## 📁 Project 4: Iguana Animation (3D Creative AI)
-
-**File:** `README.md`
+ `iguana-animation`
 
 ```markdown
 # 🦎 Iguana Animation
@@ -61,7 +58,7 @@ Concept Sketches    →   3D Modeling         →   Compositing
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/iguana-animation.git
+git clone https://github.com/salmaan112/iguana-animation.git
 cd iguana-animation
 
 # Install Blender Python API (if running scripts externally)
